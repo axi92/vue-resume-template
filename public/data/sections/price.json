@@ -1,9 +1,9 @@
 {
   "id": "price",
   "price": {
-    "child": "900",
-    "adult": "1200",
-    "couple": "1800"
+    "child": "1100",
+    "adult": "1400",
+    "couple": "2200"
   },
   "locales": {
     "en": {
