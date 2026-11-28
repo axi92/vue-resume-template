@@ -1,0 +1,35 @@
+{
+  "id": "somatic_experiencing",
+  "locales": {
+    "en": {
+      "title": "<span class='text-primary'>Somatic Experiencing®</span> - Working with the Body to Manage Stress and Trauma",
+      "paragraph": [
+        "<a href='https://seasociace.cz/' target='_blank'>Somatic Experiencing® (SE)</a> is a body-oriented approach to working with trauma and chronic stress. It was developed by American biophysicist and psychologist Dr. Peter A. Levine, based on his study of how humans and animals respond to threat.",
+        "SE is based on the understanding that trauma is not caused by the event alone, but by what happens in the nervous system afterwards. Under threat, the body triggers a defensive response: fight, flight or freeze. If this response cannot be completed, the nervous system stays on alert long after the danger has passed. This can show up as anxiety, insomnia, fatigue, muscle tension or a sense of inner restlessness.",
+        "What does a session look like?",
+        "We work “bottom-up”, mainly through awareness of the body rather than through conversation alone. Slowly and at a safe pace, you learn to notice your physical sensations and what gives you support. There is no need to describe or relive the painful event in detail, which reduces the risk of being overwhelmed by it again. This allows the nervous system to gradually release built-up tension and regain its natural ability to return to balance.",
+        "How can SE help?",
+        "• Chronic stress, overload and burnout",
+        "• After-effects of accidents, injuries, medical procedures, loss and serious illness",
+        "• Post-traumatic stress disorder (PTSD) and childhood trauma",
+        "• Anxiety, panic attacks and feelings of overwhelm",
+        "• Psychosomatic complaints such as tension-related pain, sleep problems or digestive issues"
+      ]
+    },
+    "cz": {
+      "title": "<span class='text-primary'>Somatic Experiencing®</span> - práce s tělem při zvládání stresu a traumatu",
+      "paragraph": [
+        "<a href='https://seasociace.cz/' target='_blank'>Somatic Experiencing® (SE)</a> je tělově orientovaný přístup k práci s traumatem a dlouhodobým stresem. Vyvinul ho americký biofyzik a psycholog Dr. Peter A. Levine na základě studia toho, jak lidé i zvířata reagují na ohrožení.",
+        "SE vychází z poznatku, že trauma nevzniká jen samotnou událostí, ale tím, co se po ní děje v nervovém systému. Při ohrožení tělo spustí obrannou reakci: útok, útěk nebo zamrznutí. Když se tato reakce nemůže dokončit, zůstává nervový systém v pohotovosti i dlouho poté, co nebezpečí pominulo. To se může projevit úzkostí, nespavostí, únavou, svalovým napětím nebo pocitem vnitřního neklidu.",
+        "Jak sezení probíhá?",
+        "Pracujeme „zdola nahoru“, tedy hlavně přes vnímání těla, a ne jen přes rozhovor. Pomalu a v bezpečném tempu se učíte všímat si tělesných pocitů a toho, co vám dává oporu. Bolestnou událost není nutné znovu podrobně popisovat ani prožívat, takže je menší riziko, že vás znovu zahltí. Nervový systém tak může postupně uvolnit nahromaděné napětí a znovu získat přirozenou schopnost vracet se do rovnováhy.",
+        "S čím může SE pomoci?",
+        "• Dlouhodobý stres, přetížení a syndrom vyhoření",
+        "• Následky nehod, úrazů, lékařských zákroků, ztrát a těžkých nemocí",
+        "• Posttraumatická stresová porucha (PTSD) a trauma z dětství",
+        "• Úzkosti, panické ataky a pocity zahlcení",
+        "• Psychosomatické obtíže, například tenzní bolesti, poruchy spánku nebo trávicí potíže"
+      ]
+    }
+  }
+}

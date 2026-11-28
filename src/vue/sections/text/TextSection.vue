@@ -80,6 +80,13 @@
       </p>
     </span>
 
+    <!-- Somatic Experiencing -->
+    <span v-if="sectionData.content['id'] == 'somatic_experiencing'">
+      <p v-if="sectionData.content['locales']['paragraph']" class="fs-6"
+        v-for="(paragraph, index) in sectionData.content['locales']['paragraph']" :key="index" v-html="paragraph">
+      </p>
+    </span>
+
     <!-- Review -->
     <span v-if="sectionData.content['id'] == 'review'">
       <Review></Review>
