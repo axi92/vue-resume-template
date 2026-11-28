@@ -80,6 +80,13 @@
       "faIcon": "fa-regular fa-circle"
     },
     {
+      "id": "somatic_experiencing",
+      "categoryId": "info",
+      "component": "TextSection",
+      "jsonPath": "data/sections/somatic_experiencing.json",
+      "faIcon": "fa-regular fa-circle"
+    },
+    {
       "id": "contact",
       "categoryId": "contact_reviews",
       "component": "ContactSection",
