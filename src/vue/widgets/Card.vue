@@ -25,6 +25,7 @@ interface localesData {
   insuranceProviderInfo: string;
   reservations: string;
   cancellation: string;
+  payment: string;
   child: therapy;
   adult: therapy;
   couple: therapy;

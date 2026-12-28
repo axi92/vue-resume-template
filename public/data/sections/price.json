@@ -13,6 +13,7 @@
       "insuranceProviderInfo": "Clients of VZP, ČPZP, ZPMVČR, RBP, ZPŠ may be able to receive contributions for therapy from their insurance providers. For more detailed information and current conditions, please contact your health insurance company.",
       "reservations": "Scheduled appointments are binding. Reservations can be canceled or rescheduled no later than 48 hours in advance.",
       "cancellation": "Later cancellations incur a cancellation fee of 500 CZK. If canceled less than 24 hours before the scheduled appointment, the cancellation fee is equal to the cost of the consultation.",
+      "payment": "Due to the rollout of EET (electronic sales registration), payments for consultations are processed exclusively via remote bank transfer (before or after the session). Cash payments and scanning a QR code directly in the office are not available. I am happy to issue an invoice upon request. Thank you for your understanding.",
       "child": {
         "title": "Children",
         "text": "Children up to 15 years old, full-time students",
@@ -37,6 +38,7 @@
       "insuranceProviderInfo": "Klienti VZP, ČPZP, ZPMVČR, RBP, ZPŠ mají možnost získat od svých pojišťoven příspěvky na terapii. Pro bližší informace a aktuální podmínky se prosím obraťte na svoji zdravotní pojišťovnu.",
       "reservations": "Domluvené termíny jsou závazné. Rezervaci je možné zrušit nebo přeobjednat nejpozději 48 hodin předem.",
       "cancellation": "Později je účtován storno poplatek ve výši 500 Kč. Méně než 24 hodin před smluveným termínem je pak storno poplatek ve výši ceny konzultace.",
+      "payment": "V souvislosti se zavedením EET probíhají platby za konzultace výhradně bankovním převodem na dálku (před sezením nebo po něm). Platba v hotovosti ani načítání QR kódu přímo v pracovně není možná. Na vyžádání vám ráda vystavím fakturu. Děkuji za pochopení.",
       "child": {
         "title": "Děti",
         "text": "Děti do 15 let, studenti prezenčního studia",
