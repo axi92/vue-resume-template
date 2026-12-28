@@ -51,6 +51,8 @@
         {{ sectionData.content['locales'].insuranceProviderInfo }}
         {{ sectionData.content['locales'].reservations }}
         {{ sectionData.content['locales'].cancellation }}
+        <br><br>
+        {{ sectionData.content['locales'].payment }}
       </p>
     </span>
 

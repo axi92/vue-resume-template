@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import VueTurnstile from 'vue-turnstile'
-import { ref, watch, defineProps, defineEmits } from 'vue'
+import { ref, watch } from 'vue'
 
 const props = defineProps<{ modelValue: string }>()
 const emit = defineEmits(['update:modelValue'])
